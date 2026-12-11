@@ -1,0 +1,15 @@
+path: D:/Geek_Project/datasets/apple_orange_8
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: Apple_Overripe
+  1: Apple_Ripe
+  2: Apple_Rotten
+  3: Apple_Unripe
+  4: Orange_Overripe
+  5: Orange_Ripe
+  6: Orange_Rotten
+  7: Orange_Unripe
