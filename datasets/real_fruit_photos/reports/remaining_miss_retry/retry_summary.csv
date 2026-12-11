@@ -1,0 +1,3 @@
+﻿image_id,width,height,detection_count,class_counts,label_path,preview_path
+RF0099,3024,4032,2,{'Orange_Ripe': 2},D:\Geek_Project\datasets\real_fruit_photos\reports\remaining_miss_retry\labels\RF0099.txt,D:\Geek_Project\datasets\real_fruit_photos\reports\remaining_miss_retry\previews\RF0099_retry.jpg
+RF0153,3024,4032,9,"{'Orange_Rotten': 6, 'Orange_Ripe': 3}",D:\Geek_Project\datasets\real_fruit_photos\reports\remaining_miss_retry\labels\RF0153.txt,D:\Geek_Project\datasets\real_fruit_photos\reports\remaining_miss_retry\previews\RF0153_retry.jpg

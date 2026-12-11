@@ -1,0 +1,26 @@
+CANDIDATE LABEL QUALITY ANALYSIS
+=============================================
+
+Images analyzed: 262
+
+Detection counts by source:
+initial_320: 376
+retry_640: 75
+retry_960: 48
+
+Risk image counts:
+SINGLE_SOURCE_ONLY: 256
+INTERNAL_DUPLICATE: 12
+CROSS_SOURCE_MATCH: 6
+RETRY_ONLY_DETECTION: 32
+MULTI_RETRY_DETECTION: 6
+
+Box issue records: 17
+
+Important limitations:
+- This analysis compares box geometry and class IDs only.
+- YOLO label files do not contain confidence scores.
+- Matching boxes do not prove that the fruit is correctly classified.
+- This program cannot reliably identify pears or other non-target fruits.
+- This program cannot determine whether all real fruits were detected.
+- No original labels or images were modified.

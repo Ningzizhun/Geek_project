@@ -1,0 +1,13 @@
+﻿image_id,filename,detection_count,detections,output_path
+RF0164,微信图片_20261127193654.jpg,2,Apple_Ripe:0.733 | Apple_Ripe:0.250,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0164_prediction.jpg
+RF0029,微信图片_20261127181819.jpg,2,Apple_Ripe:0.774 | Apple_Ripe:0.422,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0029_prediction.jpg
+RF0007,微信图片_20261127175523.jpg,4,Orange_Rotten:0.394 | Apple_Ripe:0.376 | Orange_Rotten:0.284 | Orange_Rotten:0.258,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0007_prediction.jpg
+RF0071,微信图片_20261127193733.jpg,2,Apple_Ripe:0.876 | Apple_Ripe:0.840,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0071_prediction.jpg
+RF0063,微信图片_20261127193643.jpg,1,Apple_Ripe:0.474,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0063_prediction.jpg
+RF0058,微信图片_20261127193637.jpg,2,Apple_Ripe:0.925 | Apple_Ripe:0.292,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0058_prediction.jpg
+RF0036,微信图片_20261127193552.jpg,2,Apple_Ripe:0.772 | Apple_Ripe:0.503,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0036_prediction.jpg
+RF0027,微信图片_20261127181444.jpg,1,Apple_Ripe:0.820,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0027_prediction.jpg
+RF0174,微信图片_20261127193709.jpg,1,Apple_Ripe:0.499,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0174_prediction.jpg
+RF0140,微信图片_20261127175540.jpg,3,Orange_Ripe:0.680 | Orange_Ripe:0.499 | Orange_Ripe:0.320,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0140_prediction.jpg
+RF0023,微信图片_20261127180947.jpg,1,Apple_Ripe:0.868,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0023_prediction.jpg
+RF0152,微信图片_20261127180440.jpg,5,Orange_Ripe:0.872 | Orange_Ripe:0.755 | Orange_Ripe:0.679 | Orange_Ripe:0.676 | Orange_Ripe:0.659,D:\Geek_Project\datasets\real_fruit_photos\reports\model_assisted_preview\RF0152_prediction.jpg
