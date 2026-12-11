@@ -1,0 +1,530 @@
+[
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 1,
+      "track_id": 4,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.4508,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 40,
+      "created_at": "2026-11-27T09:54:24.997313+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 2,
+      "track_id": 9,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.5427,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 76,
+      "created_at": "2026-11-27T09:54:25.482322+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 3,
+      "track_id": 10,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.5579,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 127,
+      "created_at": "2026-11-27T09:54:26.148369+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 4,
+      "track_id": 19,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.5446,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 209,
+      "created_at": "2026-11-27T09:54:27.252749+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 5,
+      "track_id": 21,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.6212,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 250,
+      "created_at": "2026-11-27T09:54:27.813679+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 6,
+      "track_id": 29,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.4227,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 317,
+      "created_at": "2026-11-27T09:54:28.737138+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 7,
+      "track_id": 35,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.5459,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 376,
+      "created_at": "2026-11-27T09:54:29.549261+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 8,
+      "track_id": 42,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.3506,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 433,
+      "created_at": "2026-11-27T09:54:30.327097+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 9,
+      "track_id": 55,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.535,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 480,
+      "created_at": "2026-11-27T09:54:30.975886+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 10,
+      "track_id": 60,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.381,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 548,
+      "created_at": "2026-11-27T09:54:31.894207+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 11,
+      "track_id": 61,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.466,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 589,
+      "created_at": "2026-11-27T09:54:32.481050+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 12,
+      "track_id": 73,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.5619,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 669,
+      "created_at": "2026-11-27T09:54:33.882500+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 13,
+      "track_id": 81,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.4768,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 726,
+      "created_at": "2026-11-27T09:54:34.797987+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 14,
+      "track_id": 87,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.4263,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 777,
+      "created_at": "2026-11-27T09:54:35.486851+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 15,
+      "track_id": 92,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.4459,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 834,
+      "created_at": "2026-11-27T09:54:36.405565+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  },
+  {
+    "event": "sorting_task",
+    "schema_version": "1.1",
+    "data": {
+      "task_id": 16,
+      "track_id": 98,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "confidence": 0.4542,
+      "DATA[3]": 1,
+      "DATA[4]": 0,
+      "DATA[5]": 3,
+      "expected_outlet": 2,
+      "frame_index": 892,
+      "created_at": "2026-11-27T09:54:37.187733+00:00",
+      "status": "PENDING",
+      "fruit_type": "orange",
+      "maturity": "ripe",
+      "quality_status": "good",
+      "weight": {
+        "value": null,
+        "unit": "g",
+        "status": "NOT_CONNECTED"
+      },
+      "final_grade": {
+        "value": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "actual_outlet": null,
+      "sorting_success": null,
+      "sorting_execution_status": "NOT_REPORTED"
+    }
+  }
+]

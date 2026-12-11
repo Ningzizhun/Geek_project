@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "raw_detection_records": 3380,
+    "valid_detection_events": 3380,
+    "invalid_detection_records": 0,
+    "jsonl_parse_errors": 0,
+    "raw_tasks": 16,
+    "valid_task_events": 16,
+    "invalid_tasks": 0
+  },
+  "data_source_status": {
+    "vision": "AVAILABLE",
+    "weight_measurement": "NOT_CONNECTED",
+    "final_grade_assessment": "NOT_AVAILABLE",
+    "hardware_sorting_feedback": "NOT_REPORTED"
+  },
+  "parse_errors": [],
+  "validation_errors": [],
+  "invalid_tasks": []
+}

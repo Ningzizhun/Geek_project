@@ -1,0 +1,107 @@
+{
+  "video": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\four_class_input.mp4",
+  "width": 960,
+  "height": 540,
+  "fps": 20,
+  "frames": 873,
+  "duration_seconds": 43.65,
+  "targets": [
+    {
+      "sequence": 1,
+      "class_id": 1,
+      "class_name": "Apple_Ripe",
+      "source_image": "r0_127_jpg.rf.462b712e6148cdd84e7d0a930eb4749e.jpg"
+    },
+    {
+      "sequence": 2,
+      "class_id": 7,
+      "class_name": "Orange_Unripe",
+      "source_image": "orange_2-287-_png.rf.2c537a4d07aa67628c377fb00a16840d.jpg"
+    },
+    {
+      "sequence": 3,
+      "class_id": 3,
+      "class_name": "Apple_Unripe",
+      "source_image": "img00132_png.rf.34da701443b5f5e0a3dfb52a036a3cea.jpg"
+    },
+    {
+      "sequence": 4,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "source_image": "rotated_by_15_Screen-Shot-2018-06-13-at-12-08-09-AM_png.rf.b5a37eb4e5703842658f38bb47f0549c.jpg"
+    },
+    {
+      "sequence": 5,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "source_image": "rotated_by_15_Screen-Shot-2018-06-13-at-12-04-26-AM_png.rf.2e791c1e9350ce09e43d98f8b0989b0b.jpg"
+    },
+    {
+      "sequence": 6,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "source_image": "rotated_by_15_Screen-Shot-2018-06-13-at-12-04-51-AM_png.rf.bd6214699aa9d1740db1433ff8fdd382.jpg"
+    },
+    {
+      "sequence": 7,
+      "class_id": 1,
+      "class_name": "Apple_Ripe",
+      "source_image": "img00092_png.rf.6e6f4e1092e04d0d956441d1d065c103.jpg"
+    },
+    {
+      "sequence": 8,
+      "class_id": 3,
+      "class_name": "Apple_Unripe",
+      "source_image": "r0_71_jpg.rf.8bb592487358a0e65bf464ab45f113d5.jpg"
+    },
+    {
+      "sequence": 9,
+      "class_id": 1,
+      "class_name": "Apple_Ripe",
+      "source_image": "translation_Screen-Shot-2018-06-08-at-5-10-53-PM_png.rf.c88515a3b18a6316f0dbe82c7fa6bf93.jpg"
+    },
+    {
+      "sequence": 10,
+      "class_id": 3,
+      "class_name": "Apple_Unripe",
+      "source_image": "r0_163_jpg.rf.c46787d73c30aaeb033bdb65b9c7c0f8.jpg"
+    },
+    {
+      "sequence": 11,
+      "class_id": 7,
+      "class_name": "Orange_Unripe",
+      "source_image": "image212_png.rf.9d529006d5e664c125bb1bebced0d2bf.jpg"
+    },
+    {
+      "sequence": 12,
+      "class_id": 3,
+      "class_name": "Apple_Unripe",
+      "source_image": "Screen-Shot-2018-06-08-at-5-07-18-PM_png.rf.d41e6373fd704b6d55a4a0d7701ec92f.jpg"
+    },
+    {
+      "sequence": 13,
+      "class_id": 5,
+      "class_name": "Orange_Ripe",
+      "source_image": "1_png.rf.0ef831b126785c1e22c5b2ff09b44cf0.jpg"
+    },
+    {
+      "sequence": 14,
+      "class_id": 7,
+      "class_name": "Orange_Unripe",
+      "source_image": "orange_2-288-_png.rf.dbe825cd7ee6511dc542d638188fb839.jpg"
+    },
+    {
+      "sequence": 15,
+      "class_id": 1,
+      "class_name": "Apple_Ripe",
+      "source_image": "Image_38_png.rf.0d49c63b2f742bb1bc6cda461ceb3cbb.jpg"
+    },
+    {
+      "sequence": 16,
+      "class_id": 7,
+      "class_name": "Orange_Unripe",
+      "source_image": "image283_png.rf.4d5b8b20acd7fa7c307f18b6966c9193.jpg"
+    }
+  ],
+  "purpose": "Software demonstration input using crops from annotated test images. Detection and tracking must be performed by the actual YOLO and ByteTrack pipeline."
+}

@@ -1,0 +1,113 @@
+{
+  "video": "D:\\Geek_Project\\deployment\\test_results\\clean_synthetic_video\\clean_conveyor_test.mp4",
+  "width": 960,
+  "height": 540,
+  "fps": 20,
+  "duration_seconds": 60,
+  "total_frames": 1200,
+  "belt_width_pixels": 160,
+  "fruit_size_pixels": 142,
+  "fruit_to_belt_ratio": 0.8875,
+  "fruit_spacing_pixels": 230,
+  "speed_pixels_per_frame": 4,
+  "seed": 42,
+  "purpose": "Software motion and queue-flow simulation only. Not a YOLO accuracy test or real hardware test.",
+  "sequence": [
+    {
+      "sequence_index": 1,
+      "class_name": "Orange_Unripe",
+      "fruit_type": "ORANGE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 2,
+      "class_name": "Apple_Ripe",
+      "fruit_type": "APPLE",
+      "quality": "GOOD"
+    },
+    {
+      "sequence_index": 3,
+      "class_name": "Orange_Ripe",
+      "fruit_type": "ORANGE",
+      "quality": "GOOD"
+    },
+    {
+      "sequence_index": 4,
+      "class_name": "Orange_Rotten",
+      "fruit_type": "ORANGE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 5,
+      "class_name": "Orange_Rotten",
+      "fruit_type": "ORANGE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 6,
+      "class_name": "Apple_Rotten",
+      "fruit_type": "APPLE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 7,
+      "class_name": "Orange_Overripe",
+      "fruit_type": "ORANGE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 8,
+      "class_name": "Apple_Overripe",
+      "fruit_type": "APPLE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 9,
+      "class_name": "Apple_Ripe",
+      "fruit_type": "APPLE",
+      "quality": "GOOD"
+    },
+    {
+      "sequence_index": 10,
+      "class_name": "Apple_Rotten",
+      "fruit_type": "APPLE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 11,
+      "class_name": "Orange_Ripe",
+      "fruit_type": "ORANGE",
+      "quality": "GOOD"
+    },
+    {
+      "sequence_index": 12,
+      "class_name": "Orange_Unripe",
+      "fruit_type": "ORANGE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 13,
+      "class_name": "Orange_Overripe",
+      "fruit_type": "ORANGE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 14,
+      "class_name": "Apple_Unripe",
+      "fruit_type": "APPLE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 15,
+      "class_name": "Apple_Overripe",
+      "fruit_type": "APPLE",
+      "quality": "BAD"
+    },
+    {
+      "sequence_index": 16,
+      "class_name": "Apple_Unripe",
+      "fruit_type": "APPLE",
+      "quality": "BAD"
+    }
+  ]
+}

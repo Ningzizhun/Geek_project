@@ -1,0 +1,9 @@
+﻿class_id,class_name,fruit_type,quality,outlet
+0,Apple_Overripe,0,1,3
+1,Apple_Ripe,0,0,1
+2,Apple_Rotten,0,1,3
+3,Apple_Unripe,0,1,3
+4,Orange_Overripe,1,1,3
+5,Orange_Ripe,1,0,2
+6,Orange_Rotten,1,1,3
+7,Orange_Unripe,1,1,3

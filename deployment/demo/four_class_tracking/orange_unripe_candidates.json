@@ -1,0 +1,27 @@
+[
+  {
+    "image": "image271_png.rf.213287e273c44bb56431dd49e25fcfad.jpg",
+    "iou": 0.892,
+    "confidence": 0.8976
+  },
+  {
+    "image": "image212_png.rf.9d529006d5e664c125bb1bebced0d2bf.jpg",
+    "iou": 0.916,
+    "confidence": 0.896
+  },
+  {
+    "image": "image210_png.rf.88b451f14476f627bf7044caf14487c2.jpg",
+    "iou": 0.817,
+    "confidence": 0.8953
+  },
+  {
+    "image": "image279_png.rf.0e0372f159d2419707bd91515654ec24.jpg",
+    "iou": 0.923,
+    "confidence": 0.8938
+  },
+  {
+    "image": "image283_png.rf.4d5b8b20acd7fa7c307f18b6966c9193.jpg",
+    "iou": 0.821,
+    "confidence": 0.891
+  }
+]

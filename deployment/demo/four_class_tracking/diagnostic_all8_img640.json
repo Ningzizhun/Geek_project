@@ -1,0 +1,96 @@
+{
+  "frames": 873,
+  "all_class_counts": {
+    "Apple_Ripe": 616,
+    "Orange_Rotten": 252,
+    "Apple_Unripe": 337,
+    "Orange_Ripe": 1037
+  },
+  "orange_rotten": 252,
+  "orange_unripe": 0,
+  "track_class_counts": {
+    "2": {
+      "Apple_Ripe": 199
+    },
+    "4": {
+      "Orange_Rotten": 8,
+      "Apple_Ripe": 2
+    },
+    "5": {
+      "Apple_Ripe": 43,
+      "Orange_Rotten": 135,
+      "Apple_Unripe": 4
+    },
+    "11": {
+      "Apple_Ripe": 62,
+      "Orange_Ripe": 58
+    },
+    "18": {
+      "Apple_Ripe": 12,
+      "Orange_Ripe": 182
+    },
+    "26": {
+      "Apple_Ripe": 1
+    },
+    "30": {
+      "Orange_Ripe": 204
+    },
+    "35": {
+      "Orange_Ripe": 200,
+      "Apple_Ripe": 1
+    },
+    "38": {
+      "Orange_Rotten": 2
+    },
+    "40": {
+      "Orange_Ripe": 4,
+      "Apple_Ripe": 3
+    },
+    "53": {
+      "Apple_Ripe": 118,
+      "Orange_Ripe": 3
+    },
+    "54": {
+      "Apple_Unripe": 71
+    },
+    "56": {
+      "Orange_Ripe": 1
+    },
+    "57": {
+      "Apple_Ripe": 75
+    },
+    "61": {
+      "Apple_Unripe": 137
+    },
+    "70": {
+      "Apple_Unripe": 121,
+      "Apple_Ripe": 1,
+      "Orange_Rotten": 30,
+      "Orange_Ripe": 24
+    },
+    "72": {
+      "Orange_Ripe": 201
+    },
+    "75": {
+      "Orange_Rotten": 3,
+      "Orange_Ripe": 1
+    },
+    "76": {
+      "Apple_Ripe": 2
+    },
+    "85": {
+      "Orange_Ripe": 135,
+      "Orange_Rotten": 12,
+      "Apple_Ripe": 9
+    },
+    "90": {
+      "Orange_Rotten": 10
+    },
+    "92": {
+      "Apple_Ripe": 7
+    },
+    "124": {
+      "Apple_Ripe": 7
+    }
+  }
+}

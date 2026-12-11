@@ -1,0 +1,37 @@
+{
+  "source_video": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\four_class_input.mp4",
+  "output_video": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\three_window_demo.mp4",
+  "jsonl": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\three_window_detections.jsonl",
+  "processed_frames": 873,
+  "expected_frames": 873,
+  "total_detections": 516,
+  "unique_track_ids": 6,
+  "class_detection_counts": {
+    "Orange_Ripe": 516
+  },
+  "track_class_counts": {
+    "2": {
+      "Orange_Ripe": 133
+    },
+    "4": {
+      "Orange_Ripe": 179
+    },
+    "7": {
+      "Orange_Ripe": 7
+    },
+    "10": {
+      "Orange_Ripe": 1
+    },
+    "17": {
+      "Orange_Ripe": 24
+    },
+    "20": {
+      "Orange_Ripe": 172
+    }
+  },
+  "model": "D:\\Geek_Project\\runs\\apple_orange_yolo11n_clean_v2\\weights\\best.pt",
+  "tracker": "bytetrack.yaml",
+  "confidence": 0.25,
+  "iou": 0.45,
+  "imgsz": 320
+}

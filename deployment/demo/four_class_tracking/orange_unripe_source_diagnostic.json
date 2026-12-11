@@ -1,0 +1,74 @@
+[
+  {
+    "image": "orange_2-287-_png.rf.2c537a4d07aa67628c377fb00a16840d.jpg",
+    "ground_truth": [
+      "Orange_Unripe"
+    ],
+    "predictions": [
+      {
+        "class": "Orange_Rotten",
+        "confidence": 0.9097,
+        "bbox": [
+          30.5,
+          4.2,
+          174.6,
+          230.9
+        ]
+      }
+    ]
+  },
+  {
+    "image": "image212_png.rf.9d529006d5e664c125bb1bebced0d2bf.jpg",
+    "ground_truth": [
+      "Orange_Unripe"
+    ],
+    "predictions": [
+      {
+        "class": "Orange_Unripe",
+        "confidence": 0.896,
+        "bbox": [
+          40.2,
+          63.7,
+          240.5,
+          186.1
+        ]
+      }
+    ]
+  },
+  {
+    "image": "orange_2-288-_png.rf.dbe825cd7ee6511dc542d638188fb839.jpg",
+    "ground_truth": [
+      "Orange_Unripe"
+    ],
+    "predictions": [
+      {
+        "class": "Orange_Rotten",
+        "confidence": 0.8611,
+        "bbox": [
+          52.0,
+          63.0,
+          168.6,
+          250.3
+        ]
+      }
+    ]
+  },
+  {
+    "image": "image283_png.rf.4d5b8b20acd7fa7c307f18b6966c9193.jpg",
+    "ground_truth": [
+      "Orange_Unripe"
+    ],
+    "predictions": [
+      {
+        "class": "Orange_Unripe",
+        "confidence": 0.891,
+        "bbox": [
+          23.3,
+          71.6,
+          212.3,
+          189.8
+        ]
+      }
+    ]
+  }
+]

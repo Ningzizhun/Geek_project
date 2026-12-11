@@ -1,0 +1,98 @@
+[
+  {
+    "sequence": 1,
+    "class_id": 4,
+    "class_name": "Orange_Overripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 2,
+    "class_id": 6,
+    "class_name": "Orange_Rotten",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 3,
+    "class_id": 2,
+    "class_name": "Apple_Rotten",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 4,
+    "class_id": 0,
+    "class_name": "Apple_Overripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 5,
+    "class_id": 7,
+    "class_name": "Orange_Unripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 6,
+    "class_id": 1,
+    "class_name": "Apple_Ripe",
+    "expected_outlet": 1
+  },
+  {
+    "sequence": 7,
+    "class_id": 2,
+    "class_name": "Apple_Rotten",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 8,
+    "class_id": 3,
+    "class_name": "Apple_Unripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 9,
+    "class_id": 6,
+    "class_name": "Orange_Rotten",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 10,
+    "class_id": 3,
+    "class_name": "Apple_Unripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 11,
+    "class_id": 7,
+    "class_name": "Orange_Unripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 12,
+    "class_id": 5,
+    "class_name": "Orange_Ripe",
+    "expected_outlet": 2
+  },
+  {
+    "sequence": 13,
+    "class_id": 5,
+    "class_name": "Orange_Ripe",
+    "expected_outlet": 2
+  },
+  {
+    "sequence": 14,
+    "class_id": 1,
+    "class_name": "Apple_Ripe",
+    "expected_outlet": 1
+  },
+  {
+    "sequence": 15,
+    "class_id": 4,
+    "class_name": "Orange_Overripe",
+    "expected_outlet": 3
+  },
+  {
+    "sequence": 16,
+    "class_id": 0,
+    "class_name": "Apple_Overripe",
+    "expected_outlet": 3
+  }
+]

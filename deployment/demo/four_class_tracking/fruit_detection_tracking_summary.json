@@ -1,0 +1,19 @@
+{
+  "input_video": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\four_class_input.mp4",
+  "output_video": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\fruit_detection_tracking_demo.mp4",
+  "jsonl": "D:\\Geek_Project\\deployment\\demo\\four_class_tracking\\fruit_detection_tracking_demo.jsonl",
+  "processed_frames": 873,
+  "expected_frames": 873,
+  "fps": 20.0,
+  "resolution": "1600x900",
+  "total_detections": 516,
+  "unique_track_ids": 6,
+  "class_detection_counts": {
+    "Orange_Ripe": 516
+  },
+  "model": "D:\\Geek_Project\\runs\\apple_orange_yolo11n_clean_v2\\weights\\best.pt",
+  "tracker": "bytetrack.yaml",
+  "confidence": 0.25,
+  "iou": 0.45,
+  "imgsz": 320
+}

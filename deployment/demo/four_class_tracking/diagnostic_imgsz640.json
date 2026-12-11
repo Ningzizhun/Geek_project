@@ -1,0 +1,11 @@
+{
+  "frames": 873,
+  "imgsz": 640,
+  "conf": 0.15,
+  "class_counts": {
+    "Apple_Ripe": 523,
+    "Orange_Ripe": 986,
+    "Apple_Unripe": 298
+  },
+  "unique_track_ids": 19
+}
