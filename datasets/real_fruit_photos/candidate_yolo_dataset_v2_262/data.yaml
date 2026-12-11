@@ -1,0 +1,6 @@
+path: D:/Geek_Project/datasets/real_fruit_photos/candidate_yolo_dataset_v2_262
+train: images/train
+val: images/train
+names:
+  0: Apple
+  1: Orange
